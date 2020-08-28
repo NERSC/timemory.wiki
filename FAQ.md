@@ -1,5 +1,3 @@
-# FAQ
-
 ## Why should I choose timemory instead of X for performance analysis?
 
 Does X have an API? If so, don't think of it as a choice between timemory and X, think of it as timemory being able to provide X in addition to a whole lot of other things. If X is not already provided, create a feature request or a [pull request with the implementation](https://github.com/NERSC/timemory/blob/develop/CONTRIBUTING.md).
