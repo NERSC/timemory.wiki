@@ -1,5 +1,3 @@
-Welcome to the timemory wiki!
-
 ## Python setup.py Installation
 
 Many of the CMake arguments are available via `--enable-{PACKAGE}` and `--disable-{PACKAGE}`, e.g. `--enable-mpi`, `--disable-tools`.
