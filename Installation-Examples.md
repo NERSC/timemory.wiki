@@ -19,6 +19,18 @@ python -m pip install -vvv timemory
 python -m pip install -vvv timemory --install-option=--enable-{gotcha,mpi,caliper}
 ``` 
 
+## Local Pip Installation
+
+PyPi usually only has the latest release. If you want to install the develop version, clone the repo and do a local pip install.
+
+```console
+git clone https://github.com/NERSC/timemory.git
+cd timemory
+python -m pip install -r requirements.txt
+python -m pip install -vvv .
+python -m pip install -vvv . --install-option=--enable-{cuda,gotcha,mpi}
+``` 
+
 ## Spack Installation
 
 ```console
