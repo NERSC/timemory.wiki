@@ -5,3 +5,4 @@ This wiki provides general information related to installation and answers to fr
 
 - [FAQ](https://github.com/NERSC/timemory/wiki/FAQ)
 - [Installation Examples](https://github.com/NERSC/timemory/wiki/Installation-Examples)
+- [Project Integration Examples](https://github.com/NERSC/timemory/wiki/Project-Integration-Examples)
