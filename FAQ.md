@@ -35,15 +35,15 @@ wall.diff.json
 wall.diff.jpeg
 ```
 
-### Wall-clock Baseline Results
+#### Wall-clock Baseline Results
 
 ![baseline/wall.jpeg](https://i.ibb.co/cNNPJmb/wall-orig.jpg)
 
-### Wall-clock Results from 2020-08-27_04.12_PM
+#### Wall-clock Results from 2020-08-27_04.12_PM
 
 ![baseline/2020-08-27_04.12_PM/wall.jpeg](https://i.ibb.co/yX5hW28/wall.jpg)
 
-### Wall-clock Difference between Baseline and 2020-08-27_04.12_PM
+#### Wall-clock Difference between Baseline and 2020-08-27_04.12_PM
 
 ![baseline/2020-08-27_04.13_PM/wall.diff.jpeg](https://i.ibb.co/5jQdxjk/wall-diff.jpg)
 
@@ -60,7 +60,7 @@ Recommended Steps:
   - Component definition
   - Some code in the main that uses your component around some code that will produce data for it to collect.
 
-### component-dev/CMakeLists.txt
+#### component-dev/CMakeLists.txt
 
 ```cmake
 cmake_minimum_required(VERSION 3.11 FATAL_ERROR)
@@ -81,7 +81,7 @@ find_library(TPL_LIBRARY
 target_link_libraries(ex_component_dev ${PDH_LIBRARY})
 ```
 
-### component-dev/ex_component_dev.cpp
+#### component-dev/ex_component_dev.cpp
 
 ```cpp
 #include "timemory/timemory.hpp"
