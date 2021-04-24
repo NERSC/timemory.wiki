@@ -16,8 +16,11 @@ python setup.py install --enable-gotcha --enable-mpi -- -DTIMEMORY_BUILD_TOOLS=O
 python -m pip install scikit-build
 python -m pip install -vvv timemory
 # usually easiest to specify the install options using {..} shell expansion
-python -m pip install -vvv timemory --install-option=--enable-{gotcha,mpi,caliper}
+python -m pip install -vvv --no-deps timemory --install-option=--enable-{gotcha,mpi,caliper}
 ``` 
+
+> The pip `--install-option` flag will pass these options to all packages so it is important to use `--no-deps` to avoid errors
+> about the dependencies not supporting these install options
 
 ## Local Pip Installation
 
