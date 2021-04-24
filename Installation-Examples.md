@@ -27,9 +27,11 @@ PyPi usually only has the latest release. If you want to install the develop ver
 git clone https://github.com/NERSC/timemory.git
 cd timemory
 python -m pip install -r requirements.txt
-python -m pip install -vvv .
-python -m pip install -vvv . --install-option=--enable-{cuda,gotcha,mpi}
+python -m pip install --no-build-isolation --user -vvv .
+python -m pip install --no-build-isolation --user -vvv . --install-option=--enable-{cuda,gotcha,mpi}
 ``` 
+
+> The `--no-build-isolation` option is required in order to import the scikit-build (i.e. `skbuild`) module
 
 ## Spack Installation
 
